@@ -18,9 +18,20 @@ Then here there are all the installation steps
 
 7 - close the editor and save the changes
 
-8 - edit the main.py file and scroll down until you see this
+8 - search for this file "recovery.jsonlz4" and copy it's path
 
-![percorso firefox](https://user-images.githubusercontent.com/108471111/180057871-643f9b32-e2fe-4cf0-8888-d14623b85736.png)
+9 - edit the main.py file and scroll down until you see this
+
+![percorso firefox png](https://user-images.githubusercontent.com/108471111/180058767-ddcbb454-8b26-4a76-bb4b-19684c52f989.png)
+
+10 - replace the selected area with the path you have copied
+
+11 - open a terminal and run the index.py file using " python3 index.py " to execute the program ( use this command every time you wanna run my program :)
+
+
+
+
+
 
 
 
