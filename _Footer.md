@@ -1,1 +1,0 @@
-[Installation](https://github.com/archnotwindows/poweroffer/wiki/Installation)
