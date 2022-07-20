@@ -1,0 +1,1 @@
+First of all you need to install python3 or higher in your computer
