@@ -14,7 +14,7 @@ Then here there are all the installation steps
 
 5 - open a terminal emulator and write "crontab -e" ( if is your first time you may have to choose witch editor you wanna use)
 
-6 - write at the end of the file this string " * * * * * /home/poweroffer/executable.sh "
+6 - write at the end of the file this string " */1 * * * * /usr/bin/bash  /home/poweroffer/executable.sh "
 
 7 - close the editor and save the changes
 
@@ -22,9 +22,10 @@ Then here there are all the installation steps
 
 9 - edit the main.py file and scroll down until you see this
 
-![percorso firefox png](https://user-images.githubusercontent.com/108471111/180058767-ddcbb454-8b26-4a76-bb4b-19684c52f989.png)
+![Istantanea_2022-07-21_14-07-03](https://user-images.githubusercontent.com/108471111/180209819-e4a4d0e0-80db-4a75-8689-e00b6b1ed44a.png)
 
-10 - replace the selected area with the path you have copied
+
+10 - replace the selected area with the path you have copied ( usualy this replacement is not necessary)
 
 11 - open a terminal and run the index.py file using " python3 index.py " to execute the program ( use this command every time you wanna run my program :)
 
