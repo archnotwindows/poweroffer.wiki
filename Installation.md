@@ -1,4 +1,4 @@
-WARNING!!! to use this software you must use a linux operating system and a firefox browser
+WARNING!!! to use this software you must use a linux operating system and a firefox web browser
 
 First of all you need to install python3 or higher in your computer
 
